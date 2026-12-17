@@ -52,11 +52,6 @@ Expect HTTP **200** and Alexa-shaped JSON (`outputSpeech`, `shouldEndSession`, e
 - Do **not** commit n8n credentials, Gemini API keys, or `.env` files.
 - Webhook URLs are capability URLs—treat them as secrets in public repos if the workflow has no extra auth.
 
-## Credits
-
-- Workflow inspiration: [nitefood — Alexa Gemini gist](https://gist.github.com/nitefood/e2813b900692f0ec3ed1c42e3c3a6767)
-- Documented by [pintusolanki-art](https://github.com/pintusolanki-art)
-
 ## License
 
 MIT — see [LICENSE](LICENSE).
