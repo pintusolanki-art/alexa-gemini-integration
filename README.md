@@ -27,7 +27,6 @@ Google Gemini Chat Model → Alexa JSON response
 | 7 | Alexa Console | **Test** → **Development**; Echo uses **same Amazon account** + dev skill enabled |
 
 Full instructions: [docs/SETUP.md](docs/SETUP.md)  
-Problems: [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)
 
 ## Using the skill
 
@@ -46,13 +45,7 @@ Invoke-WebRequest -Uri $uri -Method POST -ContentType "application/json" -Body $
 
 Expect HTTP **200** and Alexa-shaped JSON (`outputSpeech`, `shouldEndSession`, etc.).
 
-## Repository layout
 
-| Path | Description |
-|------|-------------|
-| [docs/SETUP.md](docs/SETUP.md) | End-to-end setup (Alexa + n8n + Gemini) |
-| [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | Locale, invocation, build, Echo, n8n issues |
-| [examples/alexa-requests/](examples/alexa-requests/) | `LaunchRequest`, `LLMIntent`, `StopIntent` samples |
 
 ## Security
 
