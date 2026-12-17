@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "session": {
+    "new": false,
+    "sessionId": "amzn1.echo-api.session.test-llm",
+    "application": {
+      "applicationId": "amzn1.ask.skill.YOUR_SKILL_ID"
+    },
+    "user": {
+      "userId": "amzn1.ask.account.TEST"
+    },
+    "attributes": {}
+  },
+  "context": {
+    "System": {
+      "application": {
+        "applicationId": "amzn1.ask.skill.YOUR_SKILL_ID"
+      },
+      "user": {
+        "userId": "amzn1.ask.account.TEST"
+      },
+      "device": {
+        "deviceId": "amzn1.ask.device.TEST",
+        "supportedInterfaces": {}
+      },
+      "apiEndpoint": "https://api.amazonalexa.com",
+      "apiAccessToken": "test"
+    }
+  },
+  "request": {
+    "type": "IntentRequest",
+    "requestId": "amzn1.echo-api.request.llm-test",
+    "timestamp": "2026-12-16T12:05:00Z",
+    "locale": "en-US",
+    "intent": {
+      "name": "LLMIntent",
+      "confirmationStatus": "NONE",
+      "slots": {
+        "question": {
+          "name": "question",
+          "value": "what is two plus two",
+          "confirmationStatus": "NONE",
+          "source": "USER",
+          "slotValue": {
+            "type": "Simple",
+            "value": "what is two plus two"
+          }
+        }
+      }
+    }
+  }
+}
